@@ -1,0 +1,337 @@
+{
+  "name": "DroidDeck (unofficial)",
+  "identifier": "io.github.shotnine.droiddeck-altstore",
+  "subtitle": "New DroidDeck for iOS releases",
+  "description": "Follows the releases of DroidDeck for iOS on GitHub. Not run by the DroidDeck developers.",
+  "iconURL": "https://raw.githubusercontent.com/Droid-Deck/DroidDeck-iOS/main/app/AppIcon60x60%403x.png",
+  "website": "https://github.com/Droid-Deck/DroidDeck-iOS",
+  "tintColor": "#1A9FFF",
+  "featuredApps": [
+    "com.droiddeck.ios"
+  ],
+  "apps": [
+    {
+      "name": "DroidDeck",
+      "bundleIdentifier": "com.droiddeck.ios",
+      "developerName": "Droid-Deck",
+      "subtitle": "Your Steam library on iPhone",
+      "localizedDescription": "Runs your Steam library on an iPhone or iPad, without a jailbreak and without streaming. An early version: expect rough edges.\n\nBefore you install:\n• iOS 26 or later, an A15 chip or newer, and about 2 GB of free space.\n• Keep the app's extension if you are asked about it. It is what unlocks the app.\n• Games need Apple's \"Increased Memory Limit\" right. The developers recommend iloader, which gives it. If the app says that games can't run, that right is missing.\n• The app must be unlocked at every start: on iOS 27 with the free Clash Mi VPN app, on iOS 26 with StikDebug. The app guides you through it.\n• It does not start inside LiveContainer.\n\nSteam is downloaded from Valve at the first start. DroidDeck has no connection to Valve or Apple.\n\nThis listing is unofficial. The downloads are the developers' own files on GitHub: https://github.com/Droid-Deck/DroidDeck-iOS",
+      "iconURL": "https://raw.githubusercontent.com/Droid-Deck/DroidDeck-iOS/main/app/AppIcon60x60%403x.png",
+      "tintColor": "#1A9FFF",
+      "category": "games",
+      "screenshots": [
+        {
+          "imageURL": "https://raw.githubusercontent.com/Droid-Deck/DroidDeck-iOS/main/docs/mangohud.webp",
+          "width": 1398,
+          "height": 645
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/Droid-Deck/DroidDeck-iOS/main/docs/performance.webp",
+          "width": 1398,
+          "height": 645
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/Droid-Deck/DroidDeck-iOS/main/docs/profile.webp",
+          "width": 1398,
+          "height": 645
+        },
+        {
+          "imageURL": "https://raw.githubusercontent.com/Droid-Deck/DroidDeck-iOS/main/docs/steam-menu.webp",
+          "width": 1398,
+          "height": 645
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "DroidDeck pairs with this iPhone to unlock itself, and Steam looks for other Steam devices on this network."
+        }
+      },
+      "versions": [
+        {
+          "version": "0.3.22",
+          "buildVersion": "131",
+          "date": "2026-12-26T11:46:54Z",
+          "localizedDescription": "Less video memory is reported to games. A game is now told of a third of the phone's free memory as video memory, so that it is less likely to fill past what iOS allows. To choose another amount, add this to a game's launch options:\n\nDXVK_CONFIG=\"dxgi.maxDeviceMemory = 2048; dxgi.maxSharedMemory = 2048\" %command%\n\nFreeing memory after a game now leaves alone the addresses the app keeps for later games.\n\nTried on an iPhone 15 Plus with iOS 27.3.1, to title screens and menus.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.22/DroidDeck.ipa",
+          "size": 5392034,
+          "sha256": "a6b764f321ca0d1e39014d68f5d76b2f9b07f8613f62c77003fc7845451e79eb",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.21",
+          "buildVersion": "128",
+          "date": "2026-12-26T10:27:05Z",
+          "localizedDescription": "A crash report says more. It now records what memory was at the address that failed. If DroidDeck closes on you, open it again, press Share under Help before starting Steam, and add the files to an issue on GitHub.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: 23 game starts in one go.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.21/DroidDeck.ipa",
+          "size": 5391771,
+          "sha256": "4dfeceef9fc91bd5af7d76b021e951e511eb483eeab803b50d3131c3e90c0863",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.20",
+          "buildVersion": "126",
+          "date": "2026-12-26T08:21:39Z",
+          "localizedDescription": "Quitting from a launcher no longer says the game showed nothing. Closing a game's launcher window, such as Hotline Miami's, or quitting an OpenGL game could bring up \"The game ended before it showed anything\".\n\nThe log says how long a game takes (from 0.3.19). It notes when a game drew its first picture and how long it ran. If a game is slow to start, send the log: press Share under Help before starting Steam.\n\nTyping in a game: hold STEAM and press X for Steam's keyboard, as on a Steam Deck.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: Portal and Hotline Miami, and the keyboard over Peggle Deluxe.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.20/DroidDeck.ipa",
+          "size": 5391706,
+          "sha256": "6c3da3329f1eaf780590db88cb55e04c20c0fd5063ca013e1fcc13b55014a34d",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.19",
+          "buildVersion": "124",
+          "date": "2026-12-26T07:53:29Z",
+          "localizedDescription": "The log says how long a game takes. It notes when a game drew its first picture and how long it ran. If a game is slow to start, send the log: press Share under Help before starting Steam.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.19/DroidDeck.ipa",
+          "size": 5391710,
+          "sha256": "144ee5e0279d614b058ef8497038545ced2a1decfd3c1334394d20b6ef14fb22",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.18",
+          "buildVersion": "121",
+          "date": "2026-12-26T07:12:38Z",
+          "localizedDescription": "Games run again with StikDebug. StikDebug 3.4.0 writes only part of a high memory address, so the memory that Windows games run from was never approved and games closed the app as they started. DroidDeck's script now approves that memory itself. With StikDebug, Steam takes a few seconds longer to start. DroidDeck's own unlock was not affected.\n\nA failed update keeps what worked. If the Windows runtime cannot be installed, the one already there now stays. (Thanks, Paci31.)\n\nTried on an iPhone 15 Plus with iOS 27.3.1: three games with StikDebug and with DroidDeck's own unlock, and an update of the Windows runtime.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.18/DroidDeck.ipa",
+          "size": 5391390,
+          "sha256": "66cb422a4bd15bf1bf6fdb1ccd91798c89e81ce1f8009eda0cead3096904ffaa",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.17",
+          "buildVersion": "115",
+          "date": "2026-12-26T03:29:52Z",
+          "localizedDescription": "A log that says what happened. The log behind \"Share\" under Help now notes each game by its Steam number when it starts and ends, the memory left, and whether Windows games got their memory for code. It still holds nothing that Steam or a game writes. After a crash, open DroidDeck again, press \"Share\" before you start Steam, and add the files to an issue.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: an install script and three games, with the new lines in the log.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.17/DroidDeck.ipa",
+          "size": 5389951,
+          "sha256": "77a500d7d9f125a00485042f24c1e63d1b3b3606d0f32d610ed0a2a3ec1b0cb2",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.16",
+          "buildVersion": "113",
+          "date": "2026-12-26T03:10:20Z",
+          "localizedDescription": "Games after games. A game that started Windows services, which many do the first time through their install script, could leave them behind when it ended. Every game after it was then refused until the app was restarted. Services now end with the game.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: eight game starts in a row in one session, with install scripts run again, and a program that starts services run again and again.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.16/DroidDeck.ipa",
+          "size": 5389932,
+          "sha256": "adba034c9c15a29082bc3363c85a40379462527803621b1d423964435bd5d253",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.15",
+          "buildVersion": "110",
+          "date": "2026-12-25T23:40:56Z",
+          "localizedDescription": "Launchers that run many helpers. Each 32-bit program left some of the translator's memory behind when it ended, so a launcher or installer that runs one helper after another could run out and crash. That memory is now given back. Installers like EA's, which start one program after another, get further.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: a fresh EA installer runs through, and Portal plays, quits and starts again.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.15/DroidDeck.ipa",
+          "size": 5389930,
+          "sha256": "866fcfbb99c0bc011723ad0952acee88c2b1da3746ae009b4902b83482b4a55b",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.14",
+          "buildVersion": "108",
+          "date": "2026-12-25T22:45:31Z",
+          "localizedDescription": "Mouse and trackpad in games. The pointer now moves, scrolls and right-clicks in a game, which an iPad with a mouse needs. I have no iPad or mouse to try it with, so tell me if it is off.\n\nInstallers that need Windows services. Wine's background services now run, along with the tools installers start (msiexec, rundll32 and the rest), and a crash in calls between Wine's own libraries is fixed. EA's installer now runs to the end.\n\nA clear message instead of a hang. If iOS does not give the app enough memory addresses for Steam's browser, the app now says so at the start and what may help.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: Steam starts, Portal plays and quits back to the library, and a fresh EA installer finishes.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.14/DroidDeck.ipa",
+          "size": 5389933,
+          "sha256": "f5637eeb182f70513441d928da88518cd941efe361426010c9b6c868b625f39b",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.13",
+          "buildVersion": "103",
+          "date": "2026-12-25T18:46:09Z",
+          "localizedDescription": "• Fixed installers and launchers that waited to download Windows' HTML engine. Programs now get the copy that Proton already has.\n• EA games: their launch link now reaches the EA app, as with Proton. Before, pressing Play did nothing. Installing and signing in to the EA app has not been tried yet, so EA games may still not start.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: a test program that uses the HTML engine, a launch link handed to Proton's launcher (without the EA app), and Portal.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
+          "size": 5389578,
+          "sha256": "e92919959bc026a768c05ef008c991bdf4ff18faecc060ebe2b4720144f4376b",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.12",
+          "buildVersion": "100",
+          "date": "2026-12-25T18:17:15Z",
+          "localizedDescription": "• The log you can share now says how far a start got. If Steam still shows no picture after 90 seconds, it also records where the app is stuck. If that happens to you, please attach the log to a report.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: a normal start, and the 90-second record with the wait shortened to one second.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.12/DroidDeck.ipa",
+          "size": 5389414,
+          "sha256": "ca37cb3dceca5316cd9a56a22b0f59d2c3b29db79fa1b778b4b7f24cb20fb72c",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.11",
+          "buildVersion": "98",
+          "date": "2026-12-25T18:02:11Z",
+          "localizedDescription": "• A keyboard connected to the iPhone or iPad now works. Games get its keys, and Steam's pages get what it types, as on a US keyboard.\n• Fixed the app closing when a keyboard was unplugged.\n\nTried on an iPhone 15 Plus with iOS 27.3.1, using a keyboard simulated over the cable rather than a physical one: typing in Steam's search, walking and the console in Portal, and unplugging it.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
+          "size": 5388638,
+          "sha256": "a55df6338b229b4cd9abcf6f969c1891dd67d2a1a9ffc513197e637ab5f03404",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.10",
+          "buildVersion": "96",
+          "date": "2026-12-25T16:44:29Z",
+          "localizedDescription": "• Fixed a crash at start in games that print with `std::cout` or use other variables of Windows' C and C++ libraries: they were given empty copies.\n• The Vulkan and Direct3D 12 driver has later fixes from Mesa, for render passes, compressed textures and running out of graphics memory.\n\nAfter the update the app downloads 54 MB once, so be online for its first start.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: tests for the library variables and for drawing, a Godot 3D scene on Direct3D 12, and Portal, Ground Zeroes and Severed Steel (its DirectX 11 choice) up to the title screens or menus.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.10/DroidDeck.ipa",
+          "size": 5387153,
+          "sha256": "a0d837e96fc16e8cd68c041a3a46ace60636d29a4b7b0adf341739d3af47b2d9",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.9",
+          "buildVersion": "91",
+          "date": "2026-12-25T15:38:25Z",
+          "localizedDescription": "• Direct3D 12 and Vulkan games get compressed textures on iPhones before the 15 Pro. Apple added them to the graphics chip with A17; older iPhones now convert them.\n• Geometry shaders work in Direct3D 12 and Vulkan, taken from Mesa.\n• Unreal Engine games no longer stop with \"Out of video memory\" while setting up Direct3D 12, and Direct3D 12 uses hundreds of MB less.\n\nAfter the update the app downloads 54 MB once, so be online for its first start.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: a drawing test for the new features, Godot on Direct3D 12 and Vulkan, and Portal, Ground Zeroes and Severed Steel (its DirectX 11 choice) up to the title screens or menus.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.9/DroidDeck.ipa",
+          "size": 5387008,
+          "sha256": "de2794f620096a18d4d1a4bfe1e9ea53710e693e1930c2d75fed6c1a26bdb1a9",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.8",
+          "buildVersion": "88",
+          "date": "2026-12-25T12:49:15Z",
+          "localizedDescription": "• Metal Gear Solid V: Ground Zeroes starts. It runs its checks on a second copy of itself and on Direct3D, and both now pass.\n• DmC: Devil May Cry starts.\n• SUPERHOT no longer runs out of memory while starting.\n• `PROTON_USE_WINED3D=1 %command%` works, as in Proton, for games that need Wine's own Direct3D 9.\n\nAfter the update the app downloads 54 MB once, so be online for its first start.\n\nTried on an iPhone 15 Plus with iOS 27.3.1, up to the title screens or menus: Ground Zeroes, DmC, SUPERHOT, Portal, Prodeus and Max Payne.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.8/DroidDeck.ipa",
+          "size": 5387008,
+          "sha256": "20e11ab0031e61d86e7ecff60674756ab0b5fdf28388f47042683718054d6ee2",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.7",
+          "buildVersion": "81",
+          "date": "2026-12-25T08:28:36Z",
+          "localizedDescription": "• Syberia starts. Games that ship the dgVoodoo wrapper now use Wine's own DirectDraw.\n• Bully: Scholarship Edition no longer hangs while loading.\n• GZDoom games run at 60 fps and draw correctly (up from 40 fps, with missing graphics fixed).\n• Closer to Proton: DLL overrides pick Wine's DLL over the game's own, and file reads, crash handlers, processor numbers and AnyCPU .NET programs behave as they do there.\n\nAfter the update the app downloads 54 MB once, so be online for its first start.\n\nTried on an iPhone 15 Plus with iOS 27.3.1, up to the title screens or menus: Syberia, Bully, Peggle, Max Payne 1 and 2, System Shock 2, Mafia, Tomb Raider: Anniversary, Omno and TIS-100.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.7/DroidDeck.ipa",
+          "size": 5386774,
+          "sha256": "63f5ea12128906a5eabaadfb1b589a96b3578276573dbb185b45a5770f988873",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.6",
+          "buildVersion": "73",
+          "date": "2026-12-25T03:10:12Z",
+          "localizedDescription": "• More memory for every game. Up to about 500 MB that the app's own code used to take is now left to the game.\n• Fewer crashes in games that pause their own threads, such as games made with RPG Maker and other NW.js or Chromium games, and programs with their own garbage collector.\n• More games and engines run: Ren'Py 8 visual novels, LÖVE games, NW.js games, and Godot 4 with OpenGL (which also needs much less memory for skies and reflections now).\n• Vulkan and Direct3D 12: Vulkan games use Mesa's KosmicKrisp driver, and Direct3D 12 games run with Valve's vkd3d-proton.\n• No restarts between games: a game that crashes no longer takes the app down, windows open under Steam's menus where they belong, and a game no longer starts with the screen size the last one set.\n\nAfter the update the app downloads 54 MB once, so be online for its first start.\n\nTried on an iPhone 15 Plus with iOS 27.3.1, up to the title screens or menus: Super Meat Boy, Thumper, DREDGE, Prodeus, LIMBO, Cruelty Squad, Stardew Valley, Hotline Miami, Sonic Mania, Peggle, Geometry Wars and Clustertruck, in one session.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.6/DroidDeck.ipa",
+          "size": 5386372,
+          "sha256": "7fb1b7b0b976fb96f24609708798e2500397fbb25c4d577f12a36c7f3a03477f",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.5",
+          "buildVersion": "68",
+          "date": "2026-12-24T18:56:26Z",
+          "localizedDescription": "• Easier to install from a Windows PC. Microsoft Defender had begun to flag a few of Wine's files inside the app, by mistake: they are built from source in this repository. The app no longer carries them. It downloads them itself when it is set up, and checks them against a fixed hash. The download went from 57 to 5.5 MB.\n• More games start. The Expendabros gets to its menu every time, not only the first; the same fix is for other older Unity games that switch to full screen. Tomb Raider: Anniversary opens its setup window.\n• Closer to Proton: full screen works in the order that Proton's DXVK has, and one more Windows file is Valve's own.\n\nAfter the update the app downloads 52 MB once, so be online for its first start.\n\nTried on an iPhone 15 Plus with iOS 27.3.1, up to the title screens or menus: The Expendabros, Tomb Raider: Anniversary, Mafia, Mirror's Edge, Portal, Castle Crashers, Super Meat Boy, System Shock 2, 8-Bit Bayonetta, LIMBO, Omno, Thumper, DREDGE and Prodeus.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.5/DroidDeck.ipa",
+          "size": 5384504,
+          "sha256": "57b538d9632b3f785796e7582abcd0406f615344a50ba9ce3392c001d7e1dd5d",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.4",
+          "buildVersion": "64",
+          "date": "2026-12-24T17:21:23Z",
+          "localizedDescription": "• Steam no longer hangs at \"Starting Steam\" on iPhones where the app does not stay unlocked. The unlock tries again by itself, and finds the iPhone's pairing service also when it is not at its usual place.\n• More games play. HYPER DEMON, Prodeus, Mafia, Deus Ex and Mirror's Edge now start, and installers that start several programs at once finish (PhysX).\n• Add your own Windows games that are not from Steam, as non-Steam games are on a Steam Deck.\n• Faster: Clustertruck's menu went from 30 to 60 pictures a second, and Deus Ex runs 2.5 times as fast. Older Direct3D games copy less, and translated code no longer counts what it does.\n• Launchers and settings windows work: their drop-down lists open, and windows lie in the right order.\n• Settings are kept. What a game saves in the registry just as it quits is no longer lost.\n• Closer to Proton: the same list of screen sizes, threads that stop when a game asks for it, Valve's changes to windows, input and focus, launch options with variables, and the brightness that a game sets.\n• Storage is given back. Each start used to leave up to 57 MB behind; the app now clears that away.\n• A better record of crashes in the log that you can share from the settings.\n\nTried on an iPhone 15 Plus with iOS 27.3.1, up to the title screens or menus: Mafia, HYPER DEMON, Prodeus, Mirror's Edge, Clustertruck, Omno, System Shock 2, Cruelty Squad, DREDGE, Portal, Stardew Valley, Thumper, Super Meat Boy, Castle Crashers, LIMBO, Lethal League and Geometry Wars, one after another without restarting the app.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.4/DroidDeck.ipa",
+          "size": 56890908,
+          "sha256": "25fe005e00e8e3a9cc3ba0f6862de75db023d4ebb00601d22c5a7df9d1f1d449",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.3",
+          "buildVersion": "61",
+          "date": "2026-12-24T10:01:52Z",
+          "localizedDescription": "• Play one game after another without restarting the app. A game's memory is given back when it ends, also when it was closed by force. Games also use less memory while they run, and get swap space on the phone's storage.\n• Older games run much faster. Peggle went from 20 to 60 pictures a second, Portal's menu from under 40 to 60, and Max Payne 2 loads in about 15 seconds instead of more than a minute.\n• Install scripts run before a game's first start, as on SteamOS. Games get the parts they ask for, such as DirectX and Visual C++.\n• Games behind a launcher start, such as Hotline Miami and Max Payne 2.\n• Valve's changes to 15 more Windows libraries, with their fixes for single games, as in Proton.\n• OpenGL games made with Godot 3 show their sky. A game that loses the GPU ends instead of hanging.\n• Setup shows how the start goes, and keeps the log of the start before.\n\nTried on an iPhone 15 Plus with iOS 27.3.1, up to the title screens or menus: Portal, Peggle, Max Payne 2, Hotline Miami, LIMBO, INSIDE, Severed Steel (DirectX 11), TUNIC, DREDGE, Thumper, Stardew Valley, Sonic Mania, Super Meat Boy, Castle Crashers and Geometry Wars.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.3/DroidDeck.ipa",
+          "size": 56837157,
+          "sha256": "f11f12a63a499af15d701e3de7ccd7d462bb066dda38b5979ee847bfe0d3dc83",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.2",
+          "buildVersion": "55",
+          "date": "2026-12-24T00:59:50Z",
+          "localizedDescription": "• \"Compatibility tool failed\" is fixed. Every Windows game stopped with this error after Steam had downloaded or updated Proton, until the app was restarted. Games now start right after the download.\n• Controllers reach Steam through SDL, as in Valve's own clients, for up to four players.\n• More textures are drawn correctly. BC6H textures, which many newer games use for lighting, are now decoded.\n• Files are found whatever the case of their names, as on a Mac. Some games did not find their own files.\n• 32-bit games behind a 64-bit launcher get the memory addresses they need.\n\nTried on an iPhone 15 Plus with iOS 27.3.1: a fresh Proton download followed by TIS-100, and the title screens of TUNIC, DREDGE and Vampire Survivors. Several controllers were tried with simulated ones.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.2/DroidDeck.ipa",
+          "size": 56772746,
+          "sha256": "7e280c30497640fdfc6aca43327e752ff6f3a02b743faeb4e5f2eb2ae1283507",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.1",
+          "buildVersion": "52",
+          "date": "2026-12-23T22:33:26Z",
+          "localizedDescription": "• Windows games find the controller the way they do on SteamOS. Steam's virtual controller now comes with the same devices and names that Proton gives it. Games that ignored the controller, such as 8-Bit Bayonetta, now work with it.\n• Valve's own controller files are used as they are, for XInput, DirectInput and Windows.Gaming.Input.\n• A held button or stick no longer carries over between a game and Steam's menus. Thanks to Paci31.\n• Launch options with quotes and backslashes reach the game as they are written. Thanks to Paci31.\n\nTried with 8-Bit Bayonetta, Geometry Wars, Castle Crashers and Stardew Valley on an iPhone 15 Plus with iOS 27.3.1, with the controls on the screen.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.1/DroidDeck.ipa",
+          "size": 57017907,
+          "sha256": "19fa919147e931272580e9e9decb526ff43d5ceceb3d91dbf0105b7b826dab01",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.3.0",
+          "buildVersion": "46",
+          "date": "2026-12-23T18:58:36Z",
+          "localizedDescription": "• The Performance tab works as on SteamOS. Open it with \"...\" in a game: frame limit, scaling mode, scaling filter with sharpness, for all games or with a profile for one. The rules are those of gamescope, SteamOS's compositor.\n• MangoHud is the performance overlay, built from its own source, with all four of Steam's levels. It can show over Steam itself too. Temperatures, clock speeds and watts are missing, because iOS tells no app these.\n• Steam's menus take the controller at once when they open over a game, and the game behind the Steam menu is blurred.\n• Night mode in the quick settings works, for Steam and games.\n• A resolution for each game, in its properties in Steam.\n\n| | |\n|---|---|\n|  MangoHud at its fullest level |  The Performance tab |\n|  A profile for one game, here with 30 fps |  Steam's menu over a game |\n|  Night mode | |\n\n\"Allow Tearing\" is in the menu but changes nothing, because iOS never shows half a picture. There is no HDR.\n\nDeveloped and tried on an iPhone 15 Plus with iOS 27.3.1.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.0/DroidDeck.ipa",
+          "size": 58159691,
+          "sha256": "ba53ff2aec07124aabe6dd2fb31f2d2497c223110057499e16d283ab655937f7",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.2.0",
+          "buildVersion": "44",
+          "date": "2026-12-23T17:40:16Z",
+          "localizedDescription": "• DroidDeck unlocks itself on iOS 27. You no longer need StikDebug or a computer once the app is installed. You pair the app with the iPhone once in Settings and connect a free VPN app, Clash Mi, whenever you start Steam. The app shows you each step. StikDebug still works if you prefer it, and is the way on iOS 26.\n• A home screen. Steam starts when you tap Start Steam, or as soon as the app opens if you turn that on. The options for the on-screen controls are here too, with the log and a way to go through the setup again.\n• A new setup, upright and one step at a time.\n• Sound in Steam's own interface.\n• Fixed: up and down on both sticks were swapped in Windows games that use Steam Input.\n• Fixed: a game started after another one could run without Steam's settings. In Stardew Valley, for example, the controller then did nothing.\n\nIf your sideloading tool asks what to do with the app's extension, keep it: that is what unlocks the app.\n\nDeveloped and tried on an iPhone 15 Plus with iOS 27.3.1.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.2.0/DroidDeck.ipa",
+          "size": 56945382,
+          "sha256": "1ba397d14ca37dc8495d0941147357c429942e43e14d4f95c7316573d2be7f59",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.3",
+          "buildVersion": "37",
+          "date": "2026-12-23T14:40:18Z",
+          "localizedDescription": "• Games that can't run now say so. If the app was installed without Apple's \"Increased Memory Limit\" right, which games need, you get a message instead of nothing. The app file now also asks installers for that right.\n• A game that ends before it shows anything offers to share its log. Your Steam login name and account number are taken out. If a game doesn't work for you, please add that log to an issue, with your device and how you installed the app.\n• Stop works right after Play. Before, the game started anyway.\n• Fixed the cause of a rare crash while Steam starts.\n• The error screen and the README now say which tools for JIT are known to work. So far that is StikDebug; the app doesn't start inside LiveContainer.\n\nDeveloped on an iPhone 15 Plus with iOS 27.3.1, where these changes were tried in an app that was already installed. If this version doesn't install for you, please open an issue; 0.1.2 is still there.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.1.3/DroidDeck.ipa",
+          "size": 53335842,
+          "sha256": "e31121aa71dca5df2a251e8bd576771d52e9fc6ecd57ac6152ede5b1b8fd78d8",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.2",
+          "buildVersion": "33",
+          "date": "2026-12-23T13:34:04Z",
+          "localizedDescription": "• 32-bit games that change their own code while they run, such as older Unity games, now run the code they wrote. After many changes in a short time the app kept running the old version. In TIS-100 this caused hundreds of thousands of needless interruptions within seconds.\n\nIf you come from 0.1.0, see also 0.1.1, which changed the step that unlocks the app.\n\nDeveloped on an iPhone 15 Plus with iOS 27.3.1; other devices and versions have not been tried here yet.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.1.2/DroidDeck.ipa",
+          "size": 53331656,
+          "sha256": "7c83859aaf8a923c07deebb2534f5dd60fce81074ed2230ab0056104a1389f3c",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.1",
+          "buildVersion": "30",
+          "date": "2026-12-23T13:02:03Z",
+          "localizedDescription": "Changes to the step that unlocks the app, and to games.\n\n• Unlocking no longer depends on one particular StikDebug script request. If you assigned a script to DroidDeck in StikDebug, remove it: the app brings its own.\n• If it can't start, it says why. The old message about the iOS version could be wrong; the screen now shows the actual reason with your iPhone and iOS version, and has \"Try again\" and \"Share the log\".\n• Proton's settings for single games, and many `PROTON_...` settings in a game's launch options, now count.\n• Rumble in the phone or a controller. New, and not yet tried with a real controller.\n\nStart DroidDeck from its own icon, not from StikDebug's list. Developed on an iPhone 15 Plus with iOS 27.3.1; other devices and versions have not been tried here yet.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.1.1/DroidDeck.ipa",
+          "size": 53331545,
+          "sha256": "1fe7cc363de27603695a5f3beb61fa67bd9b272b0d0656738b462ccd22c6a7be",
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "0.1.0",
+          "buildVersion": "27",
+          "date": "2026-12-23T12:01:05Z",
+          "localizedDescription": "The first release: your Steam library on an iPhone, without a jailbreak and without streaming.\n\n• The real Steam, downloaded from Valve at the first start, in its SteamOS mode: library, store, friends, downloads, cloud saves, updates.\n• Windows games on the phone itself, 64-bit and 32-bit, with the Proton that Steam downloads, FEX, and Direct3D and OpenGL on the iPhone's GPU.\n• Steam Input as on a Steam Deck: layouts for every game, also a mouse and keyboard from the controller. Use your own controller or the one on the screen.\n• Steam's menus over a running game with STEAM and \"...\", touch everywhere, and Steam's keyboard for typing.\n\nYou need iOS 26 or later, an A15 chip or newer, a sideloading tool, and StikDebug.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.1.0/DroidDeck.ipa",
+          "size": 53311880,
+          "sha256": "457fcf110c169149faef66ec6e2e0e2223c0924f058204af88282808ba406f12",
+          "minOSVersion": "26.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
