@@ -51,6 +51,16 @@
       },
       "versions": [
         {
+          "version": "0.3.23",
+          "buildVersion": "300",
+          "date": "2026-12-28T06:51:01Z",
+          "localizedDescription": "Windows games can now run without a JIT unlock. This is a highly experimental preview for developers. Steam, Wine and a 32-bit Windows game all run on the iPhone with no debugger, no pairing and no VPN. Everything native is signed code, and the game's x86 code becomes WebAssembly, which iOS compiles itself.\n\nFrames a second on an iPhone 15 Plus with iOS 27.3.1, without the unlock:\n\n| Game | Where | Frames a second |\n| --- | --- | --- |\n| Sonic Mania | intro, Green Hill Zone | 47 to 60, 60 |\n| Max Payne | menu | 60 |\n| System Shock 2 | menu | 60 |\n| Syberia | menu | 60 |\n| Super Meat Boy | intro | 52 |\n| Deus Ex | intro | 40 to 45 |\n| Geometry Wars | menu | 27 to 42 |\n| LIMBO | title | 29 |\n| Peggle Deluxe | title | 24 |\n| The Expendabros | menu | 9 to 12 |\n| 8-Bit Bayonetta | title, in the game | 12, 3 to 7 |\n\nIt is not in the download below. It needs Steam's libraries signed for your own phone, which cannot be shared, so you have to build it yourself. It runs 32-bit games only for now, and large ones may not start. The JIT unlock is still the way to play: it runs more games, and faster.\n\nNew for everyone:\n\nGames end and start more reliably. The app waits for everything a game left running, and starts the next one only when the last one's memory is free again. Running short of memory while a game starts or while a shader is compiled no longer takes the app down in the cases we found.\n\nKeys, sticks and buttons no longer stay held when a keyboard or mouse disconnects, when the menu opens or when something interrupts a game. A touch that iOS cancels is no longer taken for a tap.\n\nThe mouse points where it should after a window changes its size, and no longer jumps when you come back from Steam's menu or start another game.\n\nUpdates of Steam repair themselves. If copying a new version of Steam fails, the last one that worked comes back, and incomplete versions are not offered any more. The saved pairing stays when the unlock fails for a passing reason.\n\nLogs to share no longer contain the commands and settings of programs that were refused.\n\nThanks to @Paci31, who wrote almost all of the fixes in this second part.\n\nTried with the unlock on an iPhone 15 Plus with iOS 27.3.1: Sonic Mania, DREDGE, Max Payne and Clustertruck, each at 60 frames a second in its intro or menu.",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.23/DroidDeck.ipa",
+          "size": 5400131,
+          "sha256": "addafa511cf2cdf2907e102ce720ec39c11f004e57acb6ba1912d3a3f9ba907e",
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.3.22",
           "buildVersion": "131",
           "date": "2026-12-26T11:46:54Z",
